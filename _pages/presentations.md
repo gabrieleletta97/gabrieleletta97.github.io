@@ -9,7 +9,7 @@ classes: presentations-page
 
 ---
 ### 2026
-**[Fifth Winter Symposium in Economics and Finance]()** (_Scheuled_) <br>
+**[Fifth Winter Symposium in Economics and Finance]()** (_Schdeuled_) <br>
 Department of Economics and Finance - Università Cattolica del Sacro Cuore, Milan, Italy <br>
 *Dec 2026*
 
