@@ -14,7 +14,7 @@ category: working_papers
 permalink: /publication/7-sec
 excerpt: ''
 date: 2027-01-01
-venue: "**Epidemiology, Biostatistics, and Public Health**, 22 (1) "
+venue: "Epidemiology, Biostatistics, and Public Health, 22 (1) "
 presented_at:
 paperurl: "https://riviste.unimi.it/index.php/ebph/article/view/32483/28185"
 image: "https://gabrieleletta97.github.io/images/Big_Tab_Graph_Logit.png"
