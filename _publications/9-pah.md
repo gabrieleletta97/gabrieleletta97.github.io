@@ -10,7 +10,7 @@ category: work_in_progress
 permalink: /publication/4-pah
 excerpt: 'Work In Progress'
 venue: ""
-presented_at: "IEB Internal Working Progress - IWIP (IEB, UB, Barcelona); 1st Workshop on Economics and Primary Care (Istitut Català de la Salut, Barcelona), 19th CNES - Portuguese Health Economics Conference (UPorto, Porto); XXX AIES Conference (UniVr, Verona), Fifth Winter Symposium in Economics and Finance (DEF, UCSC, Milan)"
+presented_at: "IEB Internal Working Progress - IWIP (IEB, UB, Barcelona); 1st Workshop on Economics and Primary Care (Istitut Català de la Salut, Barcelona), 19th CNES - Portuguese Health Economics Conference (UPorto, Porto); XXX AIES Conference (UniVr, Verona), Fifth Winter Symposium in Economics and Finance (DEF, Unicatt, Milan)"
 paperurl:
 image:
 ---
