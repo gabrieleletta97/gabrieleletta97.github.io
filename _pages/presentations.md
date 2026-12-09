@@ -9,6 +9,9 @@ classes: presentations-page
 
 ---
 ### 2026
+**[Fifth Winter Symposium in Economics and Finance]()** <br>
+_Scheuled_ - Department of Economics and Finance - Università Cattolica del Sacro Cuore, Milan, Italy <br>
+*Dec 2026*
 
 **[41st AIEL Conference](https://www.aiel.it/Files/Administrator/Events/Documents/event639253232355281387.pdf)** <br>
 Italian Association of Labor Economics - Roma 3 University, Rome, Italy <br>
