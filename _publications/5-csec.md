@@ -10,7 +10,7 @@ authors:
     url: "https://sites.google.com/view/luca-salmasi/home-page"
   - name: "Gilberto Turati"
     url: "https://docenti.unicatt.it/ppd2/it/docenti/12695/gilberto-turati/profilo"
-category: working_papers
+category: publications
 permalink: /publication/5-sec
 excerpt: 'Forthcoming on **_Epidemiology, Biostatistics, and Public Health_**'
 date: 2026-01-01
