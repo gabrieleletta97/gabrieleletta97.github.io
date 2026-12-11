@@ -8,7 +8,15 @@ classes: presentations-page
 <header class="section-banner presentations-banner"><h1>Presentations</h1></header>
 
 ---
+### 2027
+**[Workshop in Economics of INnovation, Geography and Science - WINGS#2](https://sites.google.com/view/wings-workshop)** (_Scheduled_) <br>
+Department of Economics and Statistics "Cognetti de Martiis", University of Turin, Italy <br>
+*Jan 2027*
+
 ### 2026
+**[Fifth Winter Symposium in Economics and Finance](https://dipartimenti.unicatt.it/economia-e-finanza/en/news-ed-eventi/notizie/fifth-winter-symposium-economics-and-finance.html)** (_Scheduled_) <br>
+Department of Economics and Finance, Università Cattolica del Sacro Cuore, Milan, Italy <br>
+*Dec 2026*
 
 **[41st AIEL Conference](https://www.aiel.it/Files/Administrator/Events/Documents/event639253232355281387.pdf)** <br>
 Italian Association of Labor Economics - Roma 3 University, Rome, Italy <br>
