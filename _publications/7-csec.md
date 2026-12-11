@@ -10,19 +10,11 @@ authors:
     url: "https://sites.google.com/view/luca-salmasi/home-page"
   - name: "Gilberto Turati"
     url: "https://docenti.unicatt.it/ppd2/it/docenti/12695/gilberto-turati/profilo"
-<<<<<<< HEAD:_publications/5-csec.md
-category: publications
-permalink: /publication/5-sec
-excerpt: 'Forthcoming on **_Epidemiology, Biostatistics, and Public Health_**'
-date: 2026-01-01
-venue: "CIFREL Working Paper n. 04/2025"
-=======
-category: working_papers
+category: published_papers
 permalink: /publication/7-sec
 excerpt: ''
 date: 2027-01-01
 venue: "Epidemiology, Biostatistics, and Public Health, 22 (1) "
->>>>>>> c8a6a01e9fc84a485864dc101d516cd380ca764a:_publications/7-csec.md
 presented_at:
 paperurl: "https://riviste.unimi.it/index.php/ebph/article/view/32483/28185"
 image: "https://gabrieleletta97.github.io/images/Big_Tab_Graph_Logit.png"
