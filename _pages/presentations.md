@@ -14,7 +14,7 @@ Department of Economics and Statistics "Cognetti de Martiis", University of Turi
 *Jan 2027*
 
 ### 2026
-**[Fifth Winter Symposium in Economics and Finance](https://dipartimenti.unicatt.it/economia-e-finanza/en/news-ed-eventi/notizie/fifth-winter-symposium-economics-and-finance.html)** (_Scheduled_) <br>
+**[Fifth Winter Symposium in Economics and Finance](https://dipartimenti.unicatt.it/economia-e-finanza/en/news-ed-eventi/notizie/fifth-winter-symposium-economics-and-finance.html)** <br>
 Department of Economics and Finance, Università Cattolica del Sacro Cuore, Milan, Italy <br>
 *Dec 2026*
 
